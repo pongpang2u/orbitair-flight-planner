@@ -1,0 +1,1 @@
+Orbitair v1.5 — publish all files at the root of an HTTPS static site (GitHub Pages main / root). Open the URL in Safari, Share > Add to Home Screen > Open as Web App. Open online once after installation before testing offline. No external APIs. Simulation only.
